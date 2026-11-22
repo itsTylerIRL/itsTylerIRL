@@ -59,6 +59,8 @@
 <p align="center">
   <a href="https://cancel.tylerirl.com"><b>[ PLAY NOW ]</b></a>
   &nbsp;·&nbsp;
+  <a href="https://cancel.tylerirl.com/agents"><b>[ AGENTS ]</b></a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/itsTylerIRL/cancel">[ SOURCE ]</a>
 </p>
 
