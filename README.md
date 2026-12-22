@@ -13,6 +13,14 @@
       <th>Description</th>
       <th>Install</th>
     </tr>
+  <tr>
+  <td align="center">
+    <img src="https://raw.githubusercontent.com/itsTylerIRL/vantage/main/desk/web/icon.png" width="32"><br>
+    <a href="https://github.com/itsTylerIRL/vantage"><b>Vantage</b></a>
+  </td>
+    <td>A desktop environment for your ship. Window management, messaging, terminal, and system tools.</td>
+    <td><code>%vantage</code></td>
+  </tr>
     <tr>
       <td align="center">
         <img src="https://raw.githubusercontent.com/itsTylerIRL/sextant/main/desk/web/icon.png" width="32"><br>
