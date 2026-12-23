@@ -14,32 +14,32 @@
     </tr>
     <tr>
       <td align="center">
-        <img src="https://raw.githubusercontent.com/itsTylerIRL/vantage/main/desk/web/icon-192.png" width="32"><br>
-        <a href="https://github.com/itsTylerIRL/vantage"><b>Vantage</b></a>
+        <img src="https://raw.githubusercontent.com/nosfyl/vantage/main/desk/web/icon-192.png" width="32"><br>
+        <a href="https://github.com/nosfyl/vantage"><b>Vantage</b></a>
       </td>
       <td>A desktop environment for your ship. Window management, messaging, terminal, and system tools.</td>
       <td><code>%vantage</code></td>
     </tr>
     <tr>
       <td align="center">
-        <img src="https://raw.githubusercontent.com/itsTylerIRL/sextant/main/desk/web/icon.png" width="32"><br>
-        <a href="https://github.com/itsTylerIRL/sextant"><b>Sextant</b></a>
+        <img src="https://raw.githubusercontent.com/nosfyl/sextant/main/desk/web/icon.png" width="32"><br>
+        <a href="https://github.com/nosfyl/sextant"><b>Sextant</b></a>
       </td>
       <td>Explore the Urbit network. Ships, sponsors, peers, and apps.</td>
       <td><code>%sextant</code></td>
     </tr>
     <tr>
       <td align="center">
-        <img src="https://raw.githubusercontent.com/itsTylerIRL/shortwave/main/desk/web/icon.png" width="32"><br>
-        <a href="https://github.com/itsTylerIRL/shortwave"><b>Shortwave</b></a>
+        <img src="https://raw.githubusercontent.com/nosfyl/shortwave/main/desk/web/icon.png" width="32"><br>
+        <a href="https://github.com/nosfyl/shortwave"><b>Shortwave</b></a>
       </td>
       <td>Share music from your ship. Tune into other stations, curate playlists, and comment on waveforms.</td>
       <td><code>%shortwave</code></td>
     </tr>
     <tr>
       <td align="center">
-        <img src="https://raw.githubusercontent.com/itsTylerIRL/drift/main/desk/web/icon.png" width="32"><br>
-        <a href="https://github.com/itsTylerIRL/drift"><b>Drift</b></a>
+        <img src="https://raw.githubusercontent.com/nosfyl/drift/main/desk/web/icon.png" width="32"><br>
+        <a href="https://github.com/nosfyl/drift"><b>Drift</b></a>
       </td>
       <td>Generative screensavers for your ship.</td>
       <td><code>%drift</code></td>
